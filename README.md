@@ -1,113 +1,161 @@
-HEALTH MOBILE APPLICATION SYSTEM FOR ARID 
-BACHELOR OF INFORMATION TECHNOLOGY
-SCHOOL OF COMPUTER AND INFORMARTICS
+ Health Mobile Application System for Arid and Semi Arid Mothers
 
-STUDENT:KINUTHIA GRACE WANJIKU
-REGISTRATION NO :CT203/109351/22
+Bachelor of Science in Information Technology  Final Year Project
+Meru University of Science and Technology, School of Computing and Informatics
+Department of Information Technology
 
-
-Project Overview
-
-The Health Mother Mobile Application is a digital health solution designed to improve maternal care in arid and semi-arid regions.
-
-The application focuses on helping mothers access essential health information, track pregnancy progress, receive medical reminders, and connect with healthcare providers especially in underserved and remote areas.
-
-This project aims to bridge the gap between healthcare services and vulnerable communities through mobile technology.
-
-
-Key modules
-
- Module                     Description                                                           
-  
- User Management            Secure registration and authentication for mothers and health workers 
- Pregnancy Tracking         Monitor pregnancy stages and receive health tips                      
- Appointment Scheduling     Book and manage clinic visits                                         
- Notifications & Reminders  Alerts for medication, clinic visits             
- Health Education           Access maternal health information (nutrition, care, postnatal)       
- Emergency Support          Quick access to emergency contacts                                    
- Offline Access             View critical information without internet 
+Student:KINUTHIA GRACE WANJIKU
+Registration No: CT203/109351/22
 
 
 
-Tech Stack
+Overview
 
-Frontend
-Java
+HealthMama is a fully offline Android application designed for pregnant mothers and Community Health Workers (CHWs) in Kenya's Arid and Semi-Arid Lands (ASAL). The app runs a complete on-device AI diagnostic engine — no internet connection is ever required. It analyses symptoms in plain language, recommends locally available ASAL foods, generates health reports, and tracks pregnancy progress from the first week through delivery.
 
-
-Database
-SQLit
+The system addresses a real gap: in remote ASAL counties such as Turkana, Marsabit, Wajir and Garissa, the nearest hospital can be hours away and connectivity is unreliable. HealthMama puts clinical-grade guidance directly on a CHW's phone.
 
 
-Project Structure
 
-health mother-app/
-│
-├── frontend/                # Mobile application
-│   ├── screens/             # App screens
-│   ├── components/          # Reusable UI components
-│   ├── services/            # API calls
-│   ├── utils/               # Helper functions
-│   └── main.dart / App.js   # Entry point
-│
-├── backend/                 # Server-side logic
-│   ├── controllers/         # Business logic
-│   ├── routes/              # API routes
-│   ├── models/              # Database models
-│   ├── config/              # DB configuration
-│   └── server.js            # Entry point
-│
-└── README.md
+ Key Modules
+
+ Module  Description 
+Symptom Analysis   —  Free-text symptom entry analysed by an on-device ONNX model. Returns condition name, severity, what it means, and exactly what to do 
+Nutrition Guide    —  ASAL-specific food recommendations for 17 clinical conditions — moringa, camel milk, baobab, omena, sorghum and more 
+Health Report   —   Full patient health summary with ICD-11 condition code, recommended foods, actions, and clinical disclaimer 
+Pregnancy Tracker   —   Week-by-week progress, trimester, due date countdown (days · hours · minutes · seconds) |
+Due Date Alerts  —     Broadcast alert dialog at weeks 39, 40, 41+ and overdue — with live countdown and Call Linda Mama shortcut 
+Onboarding & Auth    —  Strong password registration with live strength meter, BCrypt hashing, and biometric login |
 
 
- Getting Started
-
-Prerequisites
-Node.js (v14+)
-npm 
-Android Studio / Emulator
 
 
-Backend Setup
 
-cd backend
-npm install
+Mobile App
+- Java  — Android SDK 24–36
+- ONNX Runtime for Android  `1.17.0` — on-device ML inference
 
-
-Create a .env file:
-
-PORT=5000
-DB_HOST=localhost
-DB_USER=root
-DB_PASS=your_password
-DB_NAME=health_mother_db
-JWT_SECRET=your_secret_key
-
-Run backend:
-
-npm run dev
+ ML Engine (MamaSheria ONNX v2.0)
+- Category model — 9-class symptom classifier 
+- Action model — 3-class urgency classifier: self_care / chw_review / refer_now 
+- TF-IDF vectoriser — 5,000-term vocabulary built from clinical symptom data
+- ICD-11 condition lookup — keyword scoring across 2,444 real conditions
 
 
-Frontend Setup
 
-cd frontend
-java pub get
-java run
+ Project Structure
+
+
+HealthMama/
+├── app/src/main/
+│   ├── java/com/example/healthmother/
+│   │   ├── activities/              # Login, Onboarding, Splash
+│   │   ├── engine/
+│   │   │   ├── OnnxInferenceEngine.java    # TF-IDF + dual ONNX sessions
+│   │   │   ├── RecommendationEngine.java   # Full clinical pipeline
+│   │   │   └── knowledge/
+│   │   │       ├── IcdConditionLookup.java # 2,444 ICD-11 conditions
+│   │   │       ├── MlNutritionData.java    # 17-category ASAL nutrition guide
+│   │   │       ├── FoodLookup.java         # FoodItem type definition
+│   │   │       ├── AvoidanceLookup.java    # AvoidItem type definition
+│   │   │       └── MealPlanner.java        # MealSlot type definition
+│   │   ├── fragments/
+│   │   │   ├── home/               # Pregnancy card + countdown
+│   │   │   ├── symptoms/           # Input + results screens
+│   │   │   ├── nutrition/          # Food guide display
+│   │   │   ├── report/             # Health report generation
+│   │   │   ├── profile/            # Patient profile
+│   │   │   └── onboarding/         # Registration + password
+│   │   ├── viewmodel/              # LiveData / ViewModel layer
+│   │   ├── model/                  # AnalysisResult, Severity
+│   │   └── utils/                  # PrefsManager, DateUtils, AppExecutors
+│   ├── res/
+│   │   ├── layout/                 # All XML layouts
+│   │   ├── drawable/               # Icons, backgrounds, shapes
+│   │   └── values/                 # Colors, styles, strings, themes
+│   └── assets/ml/
+│       ├── mamasheria_category.onnx          # Category classifier (840 KB)
+│       ├── mamasheria_action.onnx            # Urgency classifier (239 KB)
+│       ├── tfidf_vocab.json                  # 5,000-term vocabulary (550 KB)
+│       ├── tfidf_params.json                 # IDF values (115 KB)
+│       └── category_conditions_lookup.json  # ICD-11 conditions (671 KB)
+└── app/build.gradle.kts
+
+
+
+
+Getting Started
+
+ Prerequisites
+
+- Android Studio Hedgehog (2023.1.1) or later
+- JDK 17
+- Android device or emulator running API 24+
+- ML model assets (see below)
+
+ Setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/YOUR_USERNAME/HealthMama.git
+cd HealthMama
+```
+
+```bash
+# 2. Copy the ML model assets into the project
+# Place all 5 files inside:  app/src/main/assets/ml/
+#
+#   mamasheria_category.onnx
+#   mamasheria_action.onnx
+#   tfidf_vocab.json
+#   tfidf_params.json
+#   category_conditions_lookup.json
+```
+
+```bash
+# 3. Open in Android Studio
+# File → Open → select the HealthMama folder
+# Click Sync Now when prompted
+```
+
+```bash
+# 4. Build and run
+# Build → Clean Project
+# Build → Rebuild Project
+# Run → Run 'app'
+```
+
+The app will install on your connected device or emulator. No backend server is required — everything runs locally on the device.
+
+
+How the Diagnosis Works
+
+
+User types:  "burning urine"
+      ↓
+TF-IDF vectorisation  →  float[1][5002]
+      ↓
+Category ONNX model   →  "infectious"  (48% confidence)
+Action ONNX model     →  "chw_review"
+      ↓
+ICD-11 keyword lookup →  "Urinary tract infection"
+      ↓
+RecommendationEngine
+  ├─  WHAT THIS MEANS  →  UTI-specific clinical explanation
+  ├─  WHAT TO DO       →  6 UTI-specific action steps
+  └─  GO TO HOSPITAL   →  infectious disease red flags
+      ↓
+MlNutritionData
+  └─  "urinary" key    →  4 foods + avoidance + 6-slot meal plan
+
+
+
 
 
 License
 
-This project has been presented as a final year academic requirement at Meru University of Science and Technology. All rights are reserved by the author.
+This project is submitted as an academic final year project at Meru University of Science and Technology. All rights reserved by the author.
 
-
-Releases
-
-No releases published
-
-
-Contributors 
-
-No contributors
 
 
 Acknowledgements
