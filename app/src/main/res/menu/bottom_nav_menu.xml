@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bottom_nav_menu.xml  (res/menu/bottom_nav_menu.xml)
+    ─────────────────────────────────────────────────────────────
+    Bottom navigation menu items for BottomNavigationView.
+
+    CRITICAL: Each item's android:id MUST exactly match the
+    corresponding fragment destination id in nav_graph.xml.
+    NavigationUI.setupWithNavController() uses this id match to
+    automatically select the correct tab when the NavController
+    navigates to that destination.
+
+    Icons are vector drawables in res/drawable/.
+    Titles reference strings.xml so they can be translated.
+
+    Tint colours are controlled by the color selector
+    res/color/bottom_nav_tint_selector.xml (created below as
+    bg_bottom_nav.xml in drawables section).
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Tab 1 — Home dashboard -->
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home"
+        android:contentDescription="@string/cd_bottom_nav_home" />
+
+    <!-- Tab 2 — Symptom check -->
+    <item
+        android:id="@+id/symptomInputFragment"
+        android:icon="@drawable/ic_symptoms"
+        android:title="@string/nav_symptoms"
+        android:contentDescription="@string/cd_bottom_nav_symptoms" />
+
+    <!-- Tab 3 — Nutrition guide -->
+    <item
+        android:id="@+id/nutritionFragment"
+        android:icon="@drawable/ic_nutrition"
+        android:title="@string/nav_nutrition"
+        android:contentDescription="@string/cd_bottom_nav_nutrition" />
+
+    <!-- Tab 4 — Health report -->
+    <item
+        android:id="@+id/reportFragment"
+        android:icon="@drawable/ic_report"
+        android:title="@string/nav_report"
+        android:contentDescription="@string/cd_bottom_nav_report" />
+
+    <!-- Tab 5 — Patient profile -->
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/nav_profile"
+        android:contentDescription="@string/cd_bottom_nav_profile" />
+
+</menu>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_report.xml
+    Clipboard icon for bottom nav Report tab.
+    Uses <path> only — Android VectorDrawable does not support <line>.
+    All lines converted to M...L path data.
+-->
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Clipboard body rectangle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M8,3H5a1,1,0,0,0,-1,1V20a1,1,0,0,0,1,1H19a1,1,0,0,0,1,-1V4a1,1,0,0,0,-1,-1H16" />
+
+    <!-- Clipboard header bar (clip holder at top) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M8,3a2,2,0,0,1,2,-2h4a2,2,0,0,1,2,2v1H8Z" />
+
+    <!-- Line 1: x1=8 y1=11 x2=16 y2=11 → M 8,11 L 16,11 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 8,11 L 16,11" />
+
+    <!-- Line 2: x1=8 y1=15 x2=16 y2=15 → M 8,15 L 16,15 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 8,15 L 16,15" />
+
+    <!-- Line 3 (shorter): x1=8 y1=19 x2=13 y2=19 → M 8,19 L 13,19 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 8,19 L 13,19" />
+
+</vector>

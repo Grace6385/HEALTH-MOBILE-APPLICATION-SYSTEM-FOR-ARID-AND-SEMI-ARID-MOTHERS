@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    slide_out_left.xml
+    ──────────────────────────────────────────────────────────────────────
+    The EXITING fragment slides OUT toward the left edge of the screen.
+    Used when navigating FORWARD (swiping left → next tab).
+
+    Pair with slide_in_right.xml on the entering fragment.
+
+    Duration: 280 ms — must match slide_in_right.xml exactly so both
+    panels stay in sync during the transition.
+    Interpolator: accelerate_cubic — starts slow, then rushes off screen.
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <translate
+        android:fromXDelta="0%p"
+        android:toXDelta="-100%p"
+        android:interpolator="@android:anim/accelerate_interpolator"
+        android:duration="280" />
+
+    <alpha
+        android:fromAlpha="1.0"
+        android:toAlpha="0.85"
+        android:interpolator="@android:anim/accelerate_interpolator"
+        android:duration="280" />
+
+</set>

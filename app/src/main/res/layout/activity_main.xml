@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_main.xml
+    ─────────────────────────────────────────────────────────────
+    Custom bottom nav replaces BottomNavigationView to match the
+    HTML mockup design:
+      • White background, thin green top border
+      • Each tab: icon (22dp) + small label + 4dp green dot (active only)
+      • Active: green icon + green bold label + dot
+      • Inactive: gray icon + gray label + no dot
+      • No pill/highlight background — just the dot
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- ── NavHostFragment — fills all space above nav bar ── -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" />
+
+    <!-- ── Custom bottom navigation ─────────────────────────── -->
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_bottom_nav"
+        android:paddingTop="8dp"
+        android:paddingBottom="10dp"
+        >
+
+        <!-- Top border line -->
+        <!-- Achieved via a View sitting at the top of the nav using negative margin trick
+             Instead, we use a layer-list bg or just rely on elevation shadow.
+             The clean approach: wrap in a container with a top stroke. -->
+
+        <!-- Tab 1 — Home -->
+        <LinearLayout
+            android:id="@+id/tab_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Home tab">
+
+            <ImageView
+                android:id="@+id/tab_home_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_home"
+                android:tint="@color/bottom_nav_inactive"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tab_home_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_home"
+                android:textSize="10sp"
+                android:textColor="@color/bottom_nav_inactive"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:id="@+id/tab_home_dot"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_nav_dot"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <!-- Tab 2 — Symptoms -->
+        <LinearLayout
+            android:id="@+id/tab_symptoms"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Symptoms tab">
+
+            <ImageView
+                android:id="@+id/tab_symptoms_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_symptoms"
+                android:tint="@color/bottom_nav_inactive"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tab_symptoms_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_symptoms"
+                android:textSize="10sp"
+                android:textColor="@color/bottom_nav_inactive"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:id="@+id/tab_symptoms_dot"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_nav_dot"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <!-- Tab 3 — Nutrition -->
+        <LinearLayout
+            android:id="@+id/tab_nutrition"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Nutrition tab">
+
+            <ImageView
+                android:id="@+id/tab_nutrition_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_nutrition"
+                android:tint="@color/bottom_nav_inactive"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tab_nutrition_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_nutrition"
+                android:textSize="10sp"
+                android:textColor="@color/bottom_nav_inactive"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:id="@+id/tab_nutrition_dot"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_nav_dot"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <!-- Tab 4 — Report -->
+        <LinearLayout
+            android:id="@+id/tab_report"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Report tab">
+
+            <ImageView
+                android:id="@+id/tab_report_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_report"
+                android:tint="@color/bottom_nav_inactive"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tab_report_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_report"
+                android:textSize="10sp"
+                android:textColor="@color/bottom_nav_inactive"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:id="@+id/tab_report_dot"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_nav_dot"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <!-- Tab 5 — Profile -->
+        <LinearLayout
+            android:id="@+id/tab_profile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Profile tab">
+
+            <ImageView
+                android:id="@+id/tab_profile_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_profile"
+                android:tint="@color/bottom_nav_inactive"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tab_profile_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_profile"
+                android:textSize="10sp"
+                android:textColor="@color/bottom_nav_inactive"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:id="@+id/tab_profile_dot"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_nav_dot"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

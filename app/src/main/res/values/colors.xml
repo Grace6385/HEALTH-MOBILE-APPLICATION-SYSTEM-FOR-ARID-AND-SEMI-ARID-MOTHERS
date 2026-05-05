@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    res/values/colors.xml
+    ─────────────────────────────────────────────────────────────
+    Light-mode color palette for MamaSheria.
+
+    These are the DEFAULT colors used when the app runs in light mode
+    (MODE_NIGHT_NO, forced by MamaSheriaApp).
+
+    Dark-mode overrides (if ever needed) should go in res/values-night/colors.xml.
+-->
+<resources>
+
+    <!-- ── Primary brand greens ─────────────────────────────── -->
+    <color name="green_primary">#1A6B3A</color>
+    <color name="green_secondary">#2E8B57</color>
+    <color name="green_pressed">#155C30</color>
+    <color name="green_light">#E8F5EE</color>
+    <color name="green_border">#A8D5B8</color>
+    <color name="green_medium">#4A9B6A</color>
+
+    <!-- ── Severity LOW ──────────────────────────────────────── -->
+    <color name="severity_low_bg">#E8F5EE</color>
+    <color name="severity_low_border">#A8D5B8</color>
+    <color name="severity_low_text">#1A6B3A</color>
+
+    <!-- ── Severity MODERATE ────────────────────────────────── -->
+    <color name="severity_moderate_bg">#FFF8E1</color>
+    <color name="severity_moderate_border">#FFD54F</color>
+    <color name="severity_moderate_text">#7A5800</color>
+
+    <!-- ── Severity URGENT ──────────────────────────────────── -->
+    <color name="severity_urgent_bg">#FFF3E0</color>
+    <color name="severity_urgent_border">#FFB74D</color>
+    <color name="severity_urgent_text">#7A3800</color>
+
+    <!-- ── Severity CRITICAL ────────────────────────────────── -->
+    <color name="severity_critical_bg">#FFEBEE</color>
+    <color name="severity_critical_border">#EF9A9A</color>
+    <color name="severity_critical_text">#B71C1C</color>
+
+    <!-- ── Text roles ────────────────────────────────────────── -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#444444</color>
+    <color name="text_muted">#777777</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="text_on_green">#FFFFFF</color>
+    <color name="text_on_severity_low">#1A6B3A</color>
+    <color name="text_on_severity_moderate">#7A5800</color>
+    <color name="text_on_severity_urgent">#7A3800</color>
+    <color name="text_on_severity_critical">#B71C1C</color>
+
+    <!-- ── Surfaces ──────────────────────────────────────────── -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_page">#F5F7F5</color>
+    <color name="surface_list_item">#FFFFFF</color>
+    <color name="surface_list_alt">#F9FBF9</color>
+
+    <!-- ── Borders and dividers ──────────────────────────────── -->
+    <color name="border_light">#E0E8E2</color>
+    <color name="border_default">#C8D4CC</color>
+    <color name="divider">#EBEBEB</color>
+
+    <!-- ── Buttons ───────────────────────────────────────────── -->
+    <color name="button_primary_bg">#1A6B3A</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="button_disabled_bg">#C8D4CC</color>
+    <color name="button_disabled_text">#888888</color>
+    <color name="button_secondary_bg">#FFFFFF</color>
+    <color name="button_secondary_border">#1A6B3A</color>
+    <color name="button_secondary_text">#1A6B3A</color>
+
+    <!-- ── Alert / danger ────────────────────────────────────── -->
+    <color name="alert_red">#D32F2F</color>
+    <color name="alert_red_light">#FFEBEE</color>
+    <color name="alert_red_border">#EF9A9A</color>
+    <color name="alert_amber">#F9A825</color>
+
+    <!-- ── Bottom navigation ─────────────────────────────────── -->
+    <color name="bottom_nav_active">#1A6B3A</color>
+    <color name="bottom_nav_inactive">#9E9E9E</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_top_border">#E0E8E2</color>
+
+    <!-- ── Input fields ──────────────────────────────────────── -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#C8D4CC</color>
+    <color name="input_border_focused">#1A6B3A</color>
+    <color name="input_text">#1A1A1A</color>
+    <color name="input_hint">#AAAAAA</color>
+    <color name="input_error">#D32F2F</color>
+
+    <!-- ── Chips ─────────────────────────────────────────────── -->
+    <color name="chip_selected_bg">#E8F5EE</color>
+    <color name="chip_selected_border">#1A6B3A</color>
+    <color name="chip_selected_text">#1A6B3A</color>
+    <color name="chip_unselected_bg">#F5F7F5</color>
+    <color name="chip_unselected_border">#C8D4CC</color>
+    <color name="chip_unselected_text">#555555</color>
+
+    <!-- ── Progress / completion ─────────────────────────────── -->
+    <color name="progress_track">#D8E8DC</color>
+    <color name="progress_fill">#1A6B3A</color>
+    <color name="progress_on_header">#FFFFFF</color>
+    <color name="progress_track_on_header">#2E8B57</color>
+
+    <!-- ── Transparent overlays ──────────────────────────────── -->
+    <color name="scrim_light">#66000000</color>
+    <color name="ripple_green">#1A1A6B3A</color>
+
+</resources>

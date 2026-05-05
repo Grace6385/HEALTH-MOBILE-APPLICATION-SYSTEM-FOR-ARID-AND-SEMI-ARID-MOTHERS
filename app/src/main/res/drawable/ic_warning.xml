@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_warning.xml — warning triangle for emergency alerts (Phase 4)
+    <line> and <circle> are invalid in Android VectorDrawable.
+    line(x1=12,y1=9,x2=12,y2=13) → M 12,9 L 12,13
+    circle(cx=12,cy=17,r=1)      → M 11,17 A 1,1 0 1,0 13,17 A 1,1 0 1,0 11,17 Z
+-->
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Triangle outline -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFC0392B"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10.29,3.86L1.82,18a2,2,0,0,0,1.71,3H20.47a2,2,0,0,0,1.71,-3L13.71,3.86a2,2,0,0,0,-3.42,0Z" />
+
+    <!-- Vertical bar: line x1=12 y1=9 x2=12 y2=13 → M 12,9 L 12,13 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFC0392B"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 12,9 L 12,13" />
+
+    <!-- Dot: circle cx=12 cy=17 r=1 → two-arc path -->
+    <path
+        android:fillColor="#FFC0392B"
+        android:pathData="M 11,17 A 1,1 0 1,0 13,17 A 1,1 0 1,0 11,17 Z" />
+
+</vector>

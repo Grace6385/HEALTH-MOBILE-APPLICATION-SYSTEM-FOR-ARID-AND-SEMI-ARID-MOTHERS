@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_nutrition.xml
+    Leaf / plant icon representing food and nutrition.
+    Used in BottomNavigationView tab 3 (Nutrition Guide).
+    Size: 24×24dp viewport.
+    Inspired by moringa leaf — the signature ASAL superfood.
+-->
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Leaf shape -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,2a9,9,0,0,1,9,9c0,4.97,-4.03,9,-9,9a9,9,0,0,1,0,-18Z
+                          M12,2C12,2,6,8,6,13.5" />
+
+    <!-- Centre vein of leaf -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M12,2L12,20" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M12,20L10,22" />
+
+</vector>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_symptoms.xml
+    Stethoscope icon for bottom nav Symptoms tab.
+    Uses <path> only — Android VectorDrawable does not support <circle>.
+    All circles converted to two-arc paths.
+-->
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Stethoscope tube: earpieces down to body -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M6,3a2,2,0,0,0,-2,2v1a6,6,0,0,0,6,6h0a6,6,0,0,0,6,-6V5a2,2,0,0,0,-2,-2" />
+
+    <!-- Lower curve to chest piece -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10,12v4a4,4,0,0,0,4,4h1a3,3,0,0,0,3,-3v-1" />
+
+    <!-- Chest piece: circle cx=19 cy=17 r=2 → two-arc path -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF888888"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 17,17 A 2,2 0 1,0 21,17 A 2,2 0 1,0 17,17 Z" />
+
+    <!-- Left earpiece dot: circle cx=6 cy=3 r=1 → filled two-arc path -->
+    <path
+        android:fillColor="#FF888888"
+        android:pathData="M 5,3 A 1,1 0 1,0 7,3 A 1,1 0 1,0 5,3 Z" />
+
+    <!-- Right earpiece dot: circle cx=14 cy=3 r=1 → filled two-arc path -->
+    <path
+        android:fillColor="#FF888888"
+        android:pathData="M 13,3 A 1,1 0 1,0 15,3 A 1,1 0 1,0 13,3 Z" />
+
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    slide_in_right.xml
+    ──────────────────────────────────────────────────────────────────────
+    The ENTERING fragment slides in FROM the right edge of the screen.
+    Used when navigating FORWARD (swiping left → next tab).
+
+    Pair with slide_out_left.xml on the exiting fragment so both panels
+    move together at the same speed, giving a seamless side-scroll feel.
+
+    Duration: 280 ms — fast enough to feel instant, slow enough for the
+    user to perceive directional context.
+    Interpolator: decelerate_cubic — starts fast, eases to rest.
+-->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <translate
+        android:fromXDelta="100%p"
+        android:toXDelta="0%p"
+        android:interpolator="@android:anim/decelerate_interpolator"
+        android:duration="280" />
+
+    <!--
+        Subtle fade-in (0.85 → 1.0) removes the harsh "hard edge appears"
+        effect on lower-DPI devices.
+    -->
+    <alpha
+        android:fromAlpha="0.85"
+        android:toAlpha="1.0"
+        android:interpolator="@android:anim/decelerate_interpolator"
+        android:duration="280" />
+
+</set>

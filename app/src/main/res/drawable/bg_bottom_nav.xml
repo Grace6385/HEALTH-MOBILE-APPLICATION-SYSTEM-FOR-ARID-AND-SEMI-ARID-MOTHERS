@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_bottom_nav.xml
+    Background for the custom bottom navigation bar.
+    Produces a thin green top border exactly as in the HTML mockup
+    (border-top: 1px solid #e0f0e8) without relying on elevation.
+
+    Used as android:background="@drawable/bg_bottom_nav" on the
+    custom nav LinearLayout in activity_main.xml.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Top border line — 1dp green -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/border_light" />
+        </shape>
+    </item>
+
+    <!-- White fill — offset 1dp from top to expose the border -->
+    <item android:top="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bottom_nav_background" />
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    nav_graph.xml  (res/navigation/nav_graph.xml)
+    ─────────────────────────────────────────────────────────────
+    MamaSheria — complete navigation graph through Phase 4.
+
+    Phase 4 additions:
+      - SymptomInputFragment now has the action to SymptomResultFragment
+      - SymptomResultFragment has actions to Nutrition and Report tabs
+      - All fragment class paths updated to match actual package structure
+-->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!--  TAB 1 — Home                                         -->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.healthmother.fragments.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!--  TAB 2 — Symptoms                                     -->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/symptomInputFragment"
+        android:name="com.example.healthmother.fragments.symptoms.SymptomInputFragment"
+        android:label="@string/nav_symptoms"
+        tools:layout="@layout/fragment_symptom_input">
+
+        <!--
+            Navigates to the result screen after analysis completes.
+            SymptomInputFragment stays in the back stack so pressing
+            Back from the result screen returns here.
+        -->
+        <action
+            android:id="@+id/action_symptomInput_to_result"
+            app:destination="@id/symptomResultFragment" />
+
+    </fragment>
+
+    <!--
+        Result screen — not a tab destination, only reachable from
+        SymptomInputFragment via the action above.
+    -->
+    <fragment
+        android:id="@+id/symptomResultFragment"
+        android:name="com.example.healthmother.fragments.symptoms.SymptomResultFragment"
+        android:label="Your Results"
+        tools:layout="@layout/fragment_symptom_result">
+
+        <!--
+            "Nutrition plan" button on the result screen.
+            Navigates to the Nutrition tab root.
+        -->
+        <action
+            android:id="@+id/action_result_to_nutrition"
+            app:destination="@id/nutritionFragment"
+            app:popUpTo="@id/symptomInputFragment"
+            app:popUpToInclusive="false" />
+
+        <!--
+            "Generate report" button on the result screen.
+            Navigates to the Report tab root.
+        -->
+        <action
+            android:id="@+id/action_result_to_report"
+            app:destination="@id/reportFragment" />
+
+    </fragment>
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!--  TAB 3 — Nutrition                                    -->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/nutritionFragment"
+        android:name="com.example.healthmother.fragments.nutrition.NutritionFragment"
+        android:label="@string/nav_nutrition"
+        tools:layout="@layout/fragment_nutrition" />
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!--  TAB 4 — Report                                       -->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.example.healthmother.fragments.report.ReportFragment"
+        android:label="@string/nav_report"
+        tools:layout="@layout/fragment_report" />
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!--  TAB 5 — Profile                                      -->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.healthmother.fragments.profile.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

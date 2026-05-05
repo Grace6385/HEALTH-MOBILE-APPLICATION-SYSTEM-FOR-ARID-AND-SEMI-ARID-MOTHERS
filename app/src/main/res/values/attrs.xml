@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    attrs.xml
+    Phase 1: empty <resources> block — valid XML, no attributes yet.
+    Phase 5 will add SeverityBanner custom attributes here.
+-->
+<resources>
+</resources>

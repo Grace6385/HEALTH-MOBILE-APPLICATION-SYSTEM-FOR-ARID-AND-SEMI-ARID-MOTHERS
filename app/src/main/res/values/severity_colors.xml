@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    res/values/severity_colors.xml
+    ─────────────────────────────────────────────────────────────
+    Light-mode severity colors for MamaSheria.
+
+    Severity semantics:
+      LOW      → green  (reassuring)
+      MODERATE → amber  (caution)
+      URGENT   → orange (act soon)
+      CRITICAL → red    (act immediately)
+
+    Dark-mode overrides go in res/values-night/severity_colors.xml.
+-->
+<resources>
+
+    <!-- ── LOW ───────────────────────────────────────────────── -->
+    <color name="sev_low_label">#1A6B3A</color>
+    <color name="sev_low_title">#155C30</color>
+
+    <!-- ── MODERATE ─────────────────────────────────────────── -->
+    <color name="sev_moderate_label">#7A5800</color>
+    <color name="sev_moderate_title">#5C4000</color>
+
+    <!-- ── URGENT ───────────────────────────────────────────── -->
+    <color name="sev_urgent_label">#7A3800</color>
+    <color name="sev_urgent_title">#5C2800</color>
+
+    <!-- ── CRITICAL ─────────────────────────────────────────── -->
+    <color name="sev_critical_label">#B71C1C</color>
+    <color name="sev_critical_title">#7F0000</color>
+    <color name="sev_critical_bg">#FFEBEE</color>
+    <color name="sev_critical_border">#EF9A9A</color>
+
+</resources>

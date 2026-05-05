@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bottom_nav_tint_selector.xml
+    LOCATION: res/color/bottom_nav_tint_selector.xml
+    Color state list for BottomNavigationView icon and text tint.
+    Referenced as @color/bottom_nav_tint_selector in colors.xml and themes.xml.
+
+    active   (state_checked=true) -> #1A6B3A green_primary
+    inactive (default)            -> #888888 bottom_nav_inactive
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:state_checked="true"
+        android:color="@color/bottom_nav_active" />
+
+    <item
+        android:color="@color/bottom_nav_inactive" />
+
+</selector>

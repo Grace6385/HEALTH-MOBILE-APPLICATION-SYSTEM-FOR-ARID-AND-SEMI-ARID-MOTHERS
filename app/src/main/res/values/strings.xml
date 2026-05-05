@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml
+    ─────────────────────────────────────────────────────────────
+    All user-facing strings for MamaSheria.
+    NO hardcoded strings anywhere in Java or XML layout files.
+
+    Sections:
+      App             Global app-level strings
+      Navigation      Bottom nav labels
+      Onboarding      Splash + registration flow
+      Home            Dashboard screen
+      Symptoms        Symptom input + result screens
+      Nutrition       Nutrition plan screen
+      Report          Health report screen
+      Profile         Profile + settings screen
+      Accessibility   Content descriptions for screen readers
+      Errors          Validation and generic error messages
+      Common          Shared button labels and states
+-->
+<resources>
+
+    <!-- ── App ──────────────────────────────────────────────── -->
+    <string name="app_name">HealthMother</string>
+    <string name="app_tagline">Offline maternal health for ASAL mothers</string>
+    <string name="badge_offline">OFFLINE</string>
+
+    <!-- ── Navigation labels ────────────────────────────────── -->
+    <string name="nav_home">Home</string>
+    <string name="nav_symptoms">Symptoms</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- ── Onboarding — Welcome step ────────────────────────── -->
+    <string name="welcome_title">HealthMother</string>
+    <string name="welcome_subtitle">Offline maternal health\nfor ASAL mothers</string>
+    <string name="feature_register_title">Register users</string>
+    <string name="feature_register_desc">Validated registration with LMP auto-calculation</string>
+    <string name="feature_healthcare_title">Healthcare recommender</string>
+    <string name="feature_healthcare_desc">AI-powered personalised health guidance</string>
+    <string name="feature_nutrition_title">Nutrition recommender</string>
+    <string name="feature_nutrition_desc">ASAL foods matched to your diagnosis</string>
+    <string name="feature_report_title">Generate report</string>
+    <string name="feature_report_desc">Full health summary for you and your CHW</string>
+    <string name="feature_offline_title">Works offline</string>
+    <string name="feature_offline_desc">No internet needed after setup</string>
+
+    <!-- ── Onboarding — Step indicators ─────────────────────── -->
+    <string name="step_indicator">Step %1$d of %2$d</string>
+    <string name="step1_label">Step 1 of 2</string>
+    <string name="step2_label">Step 2 of 2</string>
+
+    <!-- ── Onboarding — Personal details (Step 1) ───────────── -->
+    <string name="personal_title">Your details</string>
+    <string name="personal_subtitle">Stored only on your phone</string>
+    <string name="field_name_label">Full name *</string>
+    <string name="field_name_hint">e.g. Amina Hassan</string>
+    <string name="field_phone_label">Phone number</string>
+    <string name="field_phone_hint">+254…</string>
+    <string name="field_region_label">County / Region *</string>
+    <string name="field_region_hint">Select region…</string>
+    <string name="field_language_label">Language</string>
+
+    <!-- ── Onboarding — Pregnancy details (Step 2) ──────────── -->
+    <string name="pregnancy_title">Last menstrual period</string>
+    <string name="pregnancy_subtitle">We use this to automatically calculate your current week, trimester, and due date — and to personalise every nutrition and health recommendation.</string>
+    <string name="lmp_field_label">First day of your last period *</string>
+    <string name="lmp_preview_title">Auto-calculated from your LMP</string>
+    <string name="lmp_weeks_label">Weeks pregnant</string>
+    <string name="lmp_trimester_label">Trimester</string>
+    <string name="lmp_due_date_label">Estimated due date</string>
+    <string name="lmp_weeks_remaining_label">Weeks remaining</string>
+
+    <!-- ── Regions ───────────────────────────────────────────── -->
+    <string name="region_turkana">Turkana</string>
+    <string name="region_marsabit">Marsabit</string>
+    <string name="region_mandera">Mandera</string>
+    <string name="region_wajir">Wajir</string>
+    <string name="region_garissa">Garissa</string>
+    <string name="region_isiolo">Isiolo</string>
+    <string name="region_samburu">Samburu</string>
+    <string name="region_kajiado">Kajiado</string>
+    <string name="region_kilifi">Kilifi</string>
+    <string name="region_kwale">Kwale</string>
+
+    <!-- ── Languages ────────────────────────────────────────── -->
+    <string name="lang_swahili">Kiswahili</string>
+    <string name="lang_english">English</string>
+    <string name="lang_somali">Somali</string>
+    <string name="lang_borana">Borana</string>
+    <string name="lang_turkana">Turkana</string>
+
+    <!-- ── Home screen ──────────────────────────────────────── -->
+    <string name="home_welcome_prefix">Welcome back</string>
+    <string name="home_pregnancy_label">Pregnancy</string>
+    <string name="home_week_format">Week %1$d</string>
+    <string name="home_trimester_format">%1$s Trimester</string>
+    <string name="home_weeks_remaining_format">%1$d weeks remaining</string>
+    <string name="home_complete_format">%1$d%% complete</string>
+    <string name="home_due_date_format">Due %1$s</string>
+    <string name="home_current_week">Current week</string>
+    <string name="home_trimester">Trimester</string>
+    <string name="home_remaining">Remaining</string>
+    <string name="home_quick_actions_title">Quick Actions</string>
+    <string name="home_tip_title">Today\'s tip</string>
+    <string name="home_tip_default">Add moringa to your morning porridge — boosts iron by 28%</string>
+    <string name="home_last_analysis_title">Last Analysis</string>
+    <string name="home_view_label">View →</string>
+    <string name="home_no_analysis_hint">Check your symptoms to get a personalised health analysis</string>
+
+    <!-- ── Quick action labels ───────────────────────────────── -->
+    <string name="action_symptoms">Check Symptoms</string>
+    <string name="action_symptoms_sub">Describe how you feel</string>
+    <string name="action_nutrition">Nutrition Guide</string>
+    <string name="action_nutrition_sub">Foods for your health</string>
+    <string name="action_report">Generate Report</string>
+    <string name="action_report_sub">Full health summary</string>
+    <string name="action_call_chw">Call CHW</string>
+    <string name="action_call_chw_sub">Linda Mama · 0800 720 022</string>
+
+    <!-- ── Symptoms — Input screen ──────────────────────────── -->
+    <string name="symptoms_title">Symptom Check</string>
+    <string name="symptoms_week_region_format">Week %1$d · %2$s County</string>
+    <string name="symptoms_describe_label">Describe how you are feeling</string>
+    <string name="symptoms_describe_hint">Tell us in your own words… e.g. I have been very tired for 3 days, my feet are swollen, I get headaches in the afternoon and feel dizzy when I stand up quickly</string>
+    <string name="symptoms_tags_label">Or tap the symptoms you have</string>
+    <string name="symptoms_offline_note">All analysis runs on your device. No internet needed.</string>
+
+    <!-- ── Symptom tags ──────────────────────────────────────── -->
+    <string name="tag_fatigue">Fatigue</string>
+    <string name="tag_headache">Headache</string>
+    <string name="tag_nausea">Nausea</string>
+    <string name="tag_swelling">Leg swelling</string>
+    <string name="tag_dizziness">Dizziness</string>
+    <string name="tag_fever">Fever</string>
+    <string name="tag_chest_pain">Chest pain</string>
+    <string name="tag_bleeding">Bleeding</string>
+    <string name="tag_back_pain">Back pain</string>
+    <string name="tag_blurred_vision">Blurred vision</string>
+    <string name="tag_breathlessness">Breathlessness</string>
+    <string name="tag_abdominal_pain">Abdominal pain</string>
+
+    <!-- ── Symptoms — Result screen ─────────────────────────── -->
+    <string name="result_what_this_means">What this means</string>
+    <string name="result_what_to_do">What to do</string>
+    <string name="result_hospital_if">Go to hospital immediately if:</string>
+    <string name="result_call_for_help">Call for help</string>
+    <string name="result_disclaimer">Analysis uses WHO ANC 2024 + MOH Kenya 2026 protocols. Supports — but does not replace — professional care.</string>
+    <string name="result_analysed_format">%1$d symptoms · Week %2$d · %3$s</string>
+    <string name="result_confidence_format">Model confidence: %1$d%%</string>
+
+    <!-- ── Nutrition screen ──────────────────────────────────── -->
+    <string name="nutrition_title">Nutrition Plan</string>
+    <string name="nutrition_personalised_label">Personalised from your analysis</string>
+    <string name="nutrition_general_label">General Plan · Week %1$d</string>
+    <string name="nutrition_priority_foods">Priority foods</string>
+    <string name="nutrition_region_format">%1$s region</string>
+    <string name="nutrition_meal_plan">Today\'s meal plan</string>
+    <string name="nutrition_what_to_avoid">What to avoid</string>
+    <string name="nutrition_no_analysis">Check your symptoms first for a personalised plan →</string>
+    <string name="nutrition_footer">Foods listed are commonly available in %1$s. Ask your CHW for local sources.</string>
+    <string name="nutrition_prepare_prefix">How to prepare: </string>
+
+    <!-- ── Report screen ────────────────────────────────────── -->
+    <string name="report_title">Health Report</string>
+    <string name="report_subtitle_format">Generated: %1$s</string>
+    <string name="report_summary_label">HealthMama — Patient Health Summary</string>
+    <string name="report_section_registration">1. Patient Registration</string>
+    <string name="report_section_pregnancy">2. Pregnancy Data</string>
+    <string name="report_section_healthcare">3. Healthcare Recommendation</string>
+    <string name="report_section_nutrition">4. Nutrition Recommendation</string>
+    <string name="report_disclaimer">Generated by HealthMama using WHO 2024 ANC and MOH Kenya 2026 protocols. Supports — but does not replace — professional clinical assessment.</string>
+    <string name="report_chw_note">For CHW / Health Worker</string>
+    <string name="report_no_analysis">Complete symptom analysis first to generate a healthcare recommendation.</string>
+
+    <!-- ── Profile screen ───────────────────────────────────── -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_lmp_row">LMP</string>
+    <string name="profile_week_row">Current week</string>
+    <string name="profile_trimester_row">Trimester</string>
+    <string name="profile_due_date_row">Estimated due date</string>
+    <string name="profile_weeks_remaining_row">Weeks remaining</string>
+
+    <!-- ── Accessibility content descriptions ───────────────── -->
+    <string name="cd_avatar">Patient profile picture</string>
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_pregnancy_progress">Pregnancy progress bar, %1$d percent complete</string>
+    <string name="cd_severity_banner">Severity level: %1$s. Condition: %2$s</string>
+    <string name="cd_call_button">Call Linda Mama helpline 0800 720 022</string>
+    <string name="cd_symptom_tag_selected">%1$s, selected</string>
+    <string name="cd_symptom_tag_unselected">%1$s, tap to select</string>
+    <string name="cd_bottom_nav_home">Home, tab 1 of 5</string>
+    <string name="cd_bottom_nav_symptoms">Symptom Check, tab 2 of 5</string>
+    <string name="cd_bottom_nav_nutrition">Nutrition, tab 3 of 5</string>
+    <string name="cd_bottom_nav_report">Report, tab 4 of 5</string>
+    <string name="cd_bottom_nav_profile">Profile, tab 5 of 5</string>
+
+    <!-- ── Validation errors ────────────────────────────────── -->
+    <string name="error_name_required">Please enter your full name</string>
+    <string name="error_name_too_short">Name must be at least 2 characters</string>
+    <string name="error_phone_invalid">Enter a valid phone number</string>
+    <string name="error_region_required">Please select your county or region</string>
+    <string name="error_lmp_required">Please enter your last menstrual period date</string>
+    <string name="error_lmp_future">Date cannot be in the future</string>
+    <string name="error_lmp_too_old">Date seems too far back — please check</string>
+    <string name="error_lmp_invalid">Please enter a valid date</string>
+    <string name="error_symptom_required">Please describe your symptoms or tap a symptom above</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+
+    <!-- ── Common buttons and states ────────────────────────── -->
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_complete_registration">Complete Registration</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_analyse">Analyse My Symptoms</string>
+    <string name="btn_analysing">Analysing symptoms…</string>
+    <string name="btn_see_nutrition">See Nutrition Plan for This Condition</string>
+    <string name="btn_generate_report">Generate Report</string>
+    <string name="btn_call_linda_mama">CALL: LINDA MAMA (0800 720 022)</string>
+    <string name="btn_share_chw">Share Report with CHW (Linda Mama)</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="loading">Loading…</string>
+    <string name="week_format">Week %1$d</string>
+    <string name="weeks_format">%1$d weeks</string>
+    <string name="calories_format">%1$d kcal</string>
+
+</resources>

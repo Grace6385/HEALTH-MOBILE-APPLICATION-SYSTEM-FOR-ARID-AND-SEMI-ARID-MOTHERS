@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    integers.xml
+    ─────────────────────────────────────────────────────────────
+    Integer constants — animation durations, config values, counts.
+    All durations are in milliseconds.
+-->
+<resources>
+
+    <!-- ── Animation durations ───────────────────────────────── -->
+    <integer name="anim_fast">150</integer>
+    <integer name="anim_normal">300</integer>
+    <integer name="anim_slow">500</integer>
+    <integer name="anim_very_slow">800</integer>
+
+    <!-- ── Splash screen ─────────────────────────────────────── -->
+    <integer name="splash_delay_ms">1500</integer>
+
+    <!-- ── Fragment transitions ──────────────────────────────── -->
+    <integer name="transition_slide_ms">300</integer>
+    <integer name="transition_fade_ms">250</integer>
+
+    <!-- ── Analysis loading ──────────────────────────────────── -->
+    <!-- Minimum time the "Analysing…" state is shown so it      -->
+    <!-- doesn't flash too quickly on fast devices.              -->
+    <integer name="analysis_min_display_ms">800</integer>
+
+    <!-- ── Onboarding ────────────────────────────────────────── -->
+    <integer name="onboarding_step_count">3</integer>
+
+    <!-- ── Bottom navigation ─────────────────────────────────── -->
+    <integer name="bottom_nav_item_count">5</integer>
+
+    <!-- ── Progress bar ──────────────────────────────────────── -->
+    <integer name="progress_max">100</integer>
+
+    <!-- ── Pregnancy constants ───────────────────────────────── -->
+    <integer name="full_term_weeks">40</integer>
+    <integer name="max_safe_weeks">42</integer>
+    <integer name="max_lmp_weeks_back">45</integer>
+    <integer name="gestation_days">280</integer>
+
+    <!-- ── RecyclerView ──────────────────────────────────────── -->
+    <!-- Max actions shown in result screen without "See more"   -->
+    <integer name="max_actions_visible">9</integer>
+    <!-- Max emergency alerts shown                              -->
+    <integer name="max_alerts_visible">5</integer>
+    <!-- Max food items shown in nutrition plan                   -->
+    <integer name="max_food_items">6</integer>
+
+</resources>

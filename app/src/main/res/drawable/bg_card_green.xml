@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_card_green.xml
+    Green accent card bg — Phase 3
+    Placeholder shape — full content added in its build phase.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/surface_card" />
+    <corners android:radius="@dimen/radius_card" />
+</shape>

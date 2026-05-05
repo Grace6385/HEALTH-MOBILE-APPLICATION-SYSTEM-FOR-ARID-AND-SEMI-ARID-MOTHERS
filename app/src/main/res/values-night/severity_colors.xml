@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    res/values-night/severity_colors.xml
+    Dark-mode severity color overrides.
+    Active when AppCompatDelegate.MODE_NIGHT_YES or system dark mode is on.
+-->
+<resources>
+
+    <!-- ── LOW ───────────────────────────────────────────────── -->
+    <color name="sev_low_label">#4CAF82</color>
+    <color name="sev_low_title">#7DD4A8</color>
+
+    <!-- ── MODERATE ─────────────────────────────────────────── -->
+    <color name="sev_moderate_label">#C8A000</color>
+    <color name="sev_moderate_title">#F0C040</color>
+
+    <!-- ── URGENT ───────────────────────────────────────────── -->
+    <color name="sev_urgent_label">#E07820</color>
+    <color name="sev_urgent_title">#F4A460</color>
+
+    <!-- ── CRITICAL ─────────────────────────────────────────── -->
+    <color name="sev_critical_label">#E05555</color>
+    <color name="sev_critical_title">#F08080</color>
+    <color name="sev_critical_bg">#2A1414</color>
+    <color name="sev_critical_border">#994444</color>
+
+</resources>

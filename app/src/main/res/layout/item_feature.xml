@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_feature.xml
+    A single row in the Welcome screen feature list.
+    Green circle number on the left, title + description on the right.
+    IDs are set; WelcomeFragment sets text programmatically for each include.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="10dp"
+    android:gravity="center_vertical">
+
+    <!-- Green circle number -->
+    <TextView
+        android:id="@+id/tv_feature_number"
+        android:layout_width="@dimen/step_number_circle"
+        android:layout_height="@dimen/step_number_circle"
+        android:background="@color/green_primary"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_sm"
+        android:fontFamily="sans-serif-medium"
+        android:text="1" />
+
+    <!-- Title + description -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="14dp">
+
+        <TextView
+            android:id="@+id/tv_feature_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_md"
+            android:fontFamily="sans-serif-medium"
+            android:text="Feature title" />
+
+        <TextView
+            android:id="@+id/tv_feature_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body"
+            android:layout_marginTop="2dp"
+            android:text="Feature description" />
+
+    </LinearLayout>
+
+</LinearLayout>

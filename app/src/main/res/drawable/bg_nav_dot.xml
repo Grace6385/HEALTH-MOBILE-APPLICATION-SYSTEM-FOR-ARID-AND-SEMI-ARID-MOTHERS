@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_nav_dot.xml
+    4dp × 4dp filled circle used as the active tab indicator dot
+    in the custom bottom navigation bar. Matches the HTML mockup.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/green_primary" />
+</shape>

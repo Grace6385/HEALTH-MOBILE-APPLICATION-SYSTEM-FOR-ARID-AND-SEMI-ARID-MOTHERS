@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    arrays.xml — string-array resources for dropdown menus.
+    Used by PersonalDetailsFragment to populate AutoCompleteTextView adapters.
+-->
+<resources>
+
+    <!-- ASAL counties covered by MamaSheria -->
+    <string-array name="regions">
+        <item>Garissa</item>
+        <item>Isiolo</item>
+        <item>Kajiado</item>
+        <item>Kilifi</item>
+        <item>Kwale</item>
+        <item>Mandera</item>
+        <item>Marsabit</item>
+        <item>Samburu</item>
+        <item>Turkana</item>
+        <item>Wajir</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Languages supported by the app -->
+    <string-array name="languages">
+        <item>English</item>
+        <item>Kiswahili</item>
+        <item>Somali</item>
+        <item>Borana</item>
+        <item>Turkana</item>
+    </string-array>
+
+    <!-- Trimester display labels -->
+    <string-array name="trimesters">
+        <item>1st Trimester</item>
+        <item>2nd Trimester</item>
+        <item>3rd Trimester</item>
+    </string-array>
+
+</resources>
