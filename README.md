@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌿 HealthMama
+#  HealthMama
 
 ### *Clinical-grade maternal health guidance — entirely offline, entirely on-device*
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 🩺 Overview
+##  Overview
 
 **HealthMama** is a fully offline Android application designed for pregnant mothers and Community Health Workers (CHWs) in Kenya's **Arid and Semi-Arid Lands (ASAL)**. The app runs a complete on-device AI diagnostic engine — **no internet connection is ever required**.
 
@@ -38,26 +38,26 @@ It analyses symptoms in plain language, recommends locally available ASAL foods,
 
 ---
 
-## 📦 Key Modules
+##  Key Modules
 
 | Module | Description |
 |---|---|
-| 🔬 **Symptom Analysis** | Free-text symptom entry analysed by an on-device ONNX model. Returns condition name, severity, what it means, and exactly what to do |
-| 🥗 **Nutrition Guide** | ASAL-specific food recommendations for 17 clinical conditions — moringa, camel milk, baobab, omena, sorghum and more |
-| 📋 **Health Report** | Full patient health summary with ICD-11 condition code, recommended foods, actions, and clinical disclaimer |
-| 🤰 **Pregnancy Tracker** | Week-by-week progress, trimester display, and a live due-date countdown (days · hours · minutes · seconds) |
-| 🔔 **Due Date Alerts** | Broadcast alert dialog at weeks 39, 40, 41+ and overdue — with live countdown and *Call Linda Mama* shortcut |
-| 🔐 **Onboarding & Auth** | Strong password registration with live strength meter, BCrypt hashing, and biometric login |
+|  **Symptom Analysis** | Free-text symptom entry analysed by an on-device ONNX model. Returns condition name, severity, what it means, and exactly what to do |
+|  **Nutrition Guide** | ASAL-specific food recommendations for 17 clinical conditions — moringa, camel milk, baobab, omena, sorghum and more |
+|  **Health Report** | Full patient health summary with ICD-11 condition code, recommended foods, actions, and clinical disclaimer |
+|  **Pregnancy Tracker** | Week-by-week progress, trimester display, and a live due-date countdown (days · hours · minutes · seconds) |
+|  **Due Date Alerts** | Broadcast alert dialog at weeks 39, 40, 41+ and overdue — with live countdown and *Call Linda Mama* shortcut |
+|  **Onboarding & Auth** | Strong password registration with live strength meter, BCrypt hashing, and biometric login |
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 ### Mobile Application
 - **Java** — Android SDK 24–36
 - **ONNX Runtime for Android 1.17.0** — on-device ML inference
 
-### 🧠 ML Engine — *MamaSheria ONNX v2.0*
+###  ML Engine — *MamaSheria ONNX v2.0*
 
 | Component | Detail |
 |---|---|
@@ -68,7 +68,7 @@ It analyses symptoms in plain language, recommends locally available ASAL foods,
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 HealthMama/
@@ -109,7 +109,7 @@ HealthMama/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -150,12 +150,12 @@ cd HealthMama
 # Run  → Run 'app'
 ```
 
-> ✅ The app will install on your connected device or emulator.
+>  The app will install on your connected device or emulator.
 > **No backend server is required** — everything runs locally on the device.
 
 ---
 
-## 🔬 How the Diagnosis Works
+##  How the Diagnosis Works
 
 ```
 User types:  "burning urine"
@@ -178,7 +178,7 @@ User types:  "burning urine"
 
 ---
 
-## 🌍 Target Counties
+##  Target Counties
 
 The app is specifically optimised for CHWs and mothers in Kenya's ASAL regions:
 
@@ -186,13 +186,13 @@ The app is specifically optimised for CHWs and mothers in Kenya's ASAL regions:
 
 ---
 
-## 📄 License
+##  License
 
 This project is submitted as an academic final year project at **Meru University of Science and Technology**. All rights reserved by the author.
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - **Meru University of Science and Technology** — for the academic foundation
 - **Mr. Mwenda Gichuru** — project supervisor
